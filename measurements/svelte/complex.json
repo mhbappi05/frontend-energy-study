@@ -1,0 +1,5 @@
+{"scenario":"complex","framework":"svelte","timestamp":"2026-01-11T10:28:57.201Z","actions":[{"action":"load_dashboard","duration":1642}],"error":"page.waitForTimeout is not a function"}
+{"scenario":"complex","framework":"svelte","timestamp":"2026-01-15T08:00:05.215Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:5173"}
+{"scenario":"complex","framework":"svelte","timestamp":"2026-01-18T09:12:30.573Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:5173"}
+{"scenario":"complex","framework":"svelte","timestamp":"2026-01-18T18:03:06.399Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:5173"}
+{"scenario":"complex","framework":"svelte","timestamp":"2026-01-18T20:06:26.064Z","actions":[{"action":"load_dashboard","duration":1736},{"action":"add_5000_items","duration":40676,"iterations":50},{"action":"filter_items","duration":2325},{"action":"sort_items","duration":2372},{"action":"refresh_widgets_multiple","duration":10385,"iterations":3},{"action":"navigation_sequence","duration":16463,"transitions":5},{"action":"total","duration":88754}],"totalDuration":88754}

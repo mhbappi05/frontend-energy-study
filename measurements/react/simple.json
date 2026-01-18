@@ -1,2 +1,22 @@
 {"scenario":"simple","framework":"react","timestamp":"2025-12-12T06:49:03.399Z","actions":[],"error":"Navigation timeout of 30000 ms exceeded"}
 {"scenario":"simple","framework":"react","timestamp":"2025-12-12T06:51:25.645Z","actions":[],"error":"Navigation timeout of 30000 ms exceeded"}
+{"scenario":"simple","framework":"react","timestamp":"2026-01-09T10:29:09.195Z","actions":[{"action":"load_dashboard","duration":2474}],"error":"page.waitForTimeout is not a function"}
+{"scenario":"simple","framework":"react","timestamp":"2026-01-11T09:46:06.401Z","actions":[{"action":"load_dashboard","duration":4475}],"error":"page.waitForTimeout is not a function"}
+{"scenario":"simple","framework":"react","timestamp":"2026-01-11T10:08:53.126Z","actions":[{"action":"load_dashboard","duration":2524}],"error":"page.waitForTimeout is not a function"}
+{"scenario":"simple","framework":"react","timestamp":"2026-01-15T07:41:04.809Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"simple","framework":"react","timestamp":"2026-01-18T08:52:58.104Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"simple","framework":"react","timestamp":"2026-01-18T17:39:59.578Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"simple","framework":"react","timestamp":"2026-01-18T18:28:35.693Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"simple","framework":"react","timestamp":"2026-01-18T18:31:41.757Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"simple","framework":"react","timestamp":"2026-01-18T18:34:20.483Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"simple","framework":"react","timestamp":"2026-01-18T18:37:03.924Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"simple","framework":"react","timestamp":"2026-01-18T18:39:43.543Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"simple","framework":"react","timestamp":"2026-01-18T18:42:28.093Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"simple","framework":"react","timestamp":"2026-01-18T18:45:09.469Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"simple","framework":"react","timestamp":"2026-01-18T18:47:54.763Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"simple","framework":"react","timestamp":"2026-01-18T18:50:40.177Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"simple","framework":"react","timestamp":"2026-01-18T18:53:17.779Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"simple","framework":"react","timestamp":"2026-01-18T19:20:06.666Z","actions":[{"action":"load_dashboard","duration":2502}],"error":"page.waitForTimeout is not a function"}
+{"scenario":"simple","framework":"react","timestamp":"2026-01-18T19:23:15.871Z","actions":[{"action":"load_dashboard","duration":2572},{"action":"add_100_items","duration":2155},{"action":"filter_items","duration":1646}],"error":"Navigation timeout of 30000 ms exceeded"}
+{"scenario":"simple","framework":"react","timestamp":"2026-01-18T19:26:12.537Z","actions":[{"action":"load_dashboard","duration":2214},{"action":"add_100_items","duration":1837},{"action":"filter_items","duration":1273}],"error":"Navigation timeout of 30000 ms exceeded"}
+{"scenario":"simple","framework":"react","timestamp":"2026-01-18T19:36:44.399Z","actions":[{"action":"load_dashboard","duration":2088},{"action":"add_100_items","duration":2006},{"action":"filter_items","duration":1850},{"action":"navigate_to_about","duration":742},{"action":"navigate_to_contact","duration":715},{"action":"navigate_to_home","duration":902},{"action":"total","duration":26203}],"totalDuration":26203}

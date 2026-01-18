@@ -1,0 +1,5 @@
+{"scenario":"simple","framework":"svelte","timestamp":"2026-01-11T10:22:38.626Z","actions":[{"action":"load_dashboard","duration":2247}],"error":"page.waitForTimeout is not a function"}
+{"scenario":"simple","framework":"svelte","timestamp":"2026-01-15T07:54:18.083Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:5173"}
+{"scenario":"simple","framework":"svelte","timestamp":"2026-01-18T09:06:39.232Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:5173"}
+{"scenario":"simple","framework":"svelte","timestamp":"2026-01-18T17:56:38.515Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:5173"}
+{"scenario":"simple","framework":"svelte","timestamp":"2026-01-18T19:58:53.671Z","actions":[{"action":"load_dashboard","duration":1645},{"action":"add_100_items","duration":1565},{"action":"filter_items","duration":1792},{"action":"navigate_to_about","duration":952},{"action":"navigate_to_contact","duration":763},{"action":"navigate_to_home","duration":789},{"action":"total","duration":24186}],"totalDuration":24186}

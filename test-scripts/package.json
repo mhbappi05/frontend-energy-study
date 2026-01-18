@@ -9,6 +9,6 @@
     "test:all": "node run-all-scenarios.js"
   },
   "dependencies": {
-    "puppeteer": "^21.0.0"
+    "puppeteer": "^24.33.0"
   }
 }

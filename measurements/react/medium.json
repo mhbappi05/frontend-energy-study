@@ -1,1 +1,15 @@
 {"scenario":"medium","framework":"react","timestamp":"2025-12-12T09:20:15.264Z","actions":[],"error":"Navigation timeout of 30000 ms exceeded"}
+{"scenario":"medium","framework":"react","timestamp":"2026-01-09T10:30:31.263Z","actions":[{"action":"load_dashboard","duration":2324}],"error":"page.waitForTimeout is not a function"}
+{"scenario":"medium","framework":"react","timestamp":"2026-01-11T09:51:04.386Z","actions":[{"action":"load_dashboard","duration":2140}],"error":"page.waitForTimeout is not a function"}
+{"scenario":"medium","framework":"react","timestamp":"2026-01-11T10:11:32.814Z","actions":[{"action":"load_dashboard","duration":2201}],"error":"page.waitForTimeout is not a function"}
+{"scenario":"medium","framework":"react","timestamp":"2026-01-15T07:43:38.131Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"medium","framework":"react","timestamp":"2026-01-18T08:55:35.036Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"medium","framework":"react","timestamp":"2026-01-18T17:42:36.597Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"medium","framework":"react","timestamp":"2026-01-18T18:56:03.196Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"medium","framework":"react","timestamp":"2026-01-18T18:59:49.833Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"medium","framework":"react","timestamp":"2026-01-18T19:03:27.651Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"medium","framework":"react","timestamp":"2026-01-18T19:07:10.519Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"medium","framework":"react","timestamp":"2026-01-18T19:10:41.372Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"medium","framework":"react","timestamp":"2026-01-18T19:15:12.535Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"medium","framework":"react","timestamp":"2026-01-18T19:29:27.093Z","actions":[{"action":"load_dashboard","duration":2729},{"action":"add_1000_items","duration":23637,"iterations":10},{"action":"filter_items","duration":1854},{"action":"sort_items","duration":2257},{"action":"refresh_widgets","duration":2468}],"error":"Navigation timeout of 30000 ms exceeded"}
+{"scenario":"medium","framework":"react","timestamp":"2026-01-18T19:39:30.946Z","actions":[{"action":"load_dashboard","duration":3312},{"action":"add_1000_items","duration":20219,"iterations":10},{"action":"filter_items","duration":1435},{"action":"sort_items","duration":1867},{"action":"refresh_widgets","duration":2829},{"action":"navigate_to_contact","duration":867},{"action":"submit_form","duration":22108},{"action":"navigate_to_home","duration":1107},{"action":"total","duration":76679}],"totalDuration":76679}

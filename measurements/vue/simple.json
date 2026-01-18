@@ -1,0 +1,7 @@
+{"scenario":"simple","framework":"vue","timestamp":"2026-01-09T10:29:40.586Z","actions":[{"action":"load_dashboard","duration":4373}],"error":"page.waitForTimeout is not a function"}
+{"scenario":"simple","framework":"vue","timestamp":"2026-01-11T09:56:42.327Z","actions":[{"action":"load_dashboard","duration":2572}],"error":"page.waitForTimeout is not a function"}
+{"scenario":"simple","framework":"vue","timestamp":"2026-01-11T10:15:41.591Z","actions":[{"action":"load_dashboard","duration":2360}],"error":"page.waitForTimeout is not a function"}
+{"scenario":"simple","framework":"vue","timestamp":"2026-01-15T07:47:58.666Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:8080"}
+{"scenario":"simple","framework":"vue","timestamp":"2026-01-18T09:00:06.456Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:8080"}
+{"scenario":"simple","framework":"vue","timestamp":"2026-01-18T17:48:45.821Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:8080"}
+{"scenario":"simple","framework":"vue","timestamp":"2026-01-18T20:09:07.132Z","actions":[{"action":"load_dashboard","duration":1572},{"action":"add_100_items","duration":1873},{"action":"filter_items","duration":1851},{"action":"navigate_to_about","duration":1135},{"action":"navigate_to_contact","duration":963},{"action":"navigate_to_home","duration":1085},{"action":"total","duration":27632}],"totalDuration":27632}

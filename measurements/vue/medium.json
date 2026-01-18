@@ -1,0 +1,5 @@
+{"scenario":"medium","framework":"vue","timestamp":"2026-01-11T10:18:25.484Z","actions":[{"action":"load_dashboard","duration":1785}],"error":"page.waitForTimeout is not a function"}
+{"scenario":"medium","framework":"vue","timestamp":"2026-01-15T07:50:29.679Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:8080"}
+{"scenario":"medium","framework":"vue","timestamp":"2026-01-18T09:02:34.295Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:8080"}
+{"scenario":"medium","framework":"vue","timestamp":"2026-01-18T17:51:19.673Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:8080"}
+{"scenario":"medium","framework":"vue","timestamp":"2026-01-18T20:11:59.106Z","actions":[{"action":"load_dashboard","duration":1467},{"action":"add_1000_items","duration":19614,"iterations":10},{"action":"filter_items","duration":1448},{"action":"sort_items","duration":1944},{"action":"refresh_widgets","duration":2514},{"action":"navigate_to_contact","duration":964},{"action":"submit_form","duration":17586},{"action":"navigate_to_home","duration":918},{"action":"total","duration":71202}],"totalDuration":71202}

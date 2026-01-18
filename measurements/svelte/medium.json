@@ -1,0 +1,5 @@
+{"scenario":"medium","framework":"svelte","timestamp":"2026-01-11T10:25:26.651Z","actions":[{"action":"load_dashboard","duration":3890}],"error":"page.waitForTimeout is not a function"}
+{"scenario":"medium","framework":"svelte","timestamp":"2026-01-15T07:56:37.019Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:5173"}
+{"scenario":"medium","framework":"svelte","timestamp":"2026-01-18T09:09:03.363Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:5173"}
+{"scenario":"medium","framework":"svelte","timestamp":"2026-01-18T17:59:26.496Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:5173"}
+{"scenario":"medium","framework":"svelte","timestamp":"2026-01-18T20:01:43.262Z","actions":[{"action":"load_dashboard","duration":6583},{"action":"add_1000_items","duration":19841,"iterations":10},{"action":"filter_items","duration":1820},{"action":"sort_items","duration":1898},{"action":"refresh_widgets","duration":2262},{"action":"navigate_to_contact","duration":827},{"action":"submit_form","duration":17421},{"action":"navigate_to_home","duration":808},{"action":"total","duration":75478}],"totalDuration":75478}

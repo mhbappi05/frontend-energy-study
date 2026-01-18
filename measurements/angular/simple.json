@@ -1,0 +1,5 @@
+{"scenario":"simple","framework":"angular","timestamp":"2026-01-11T10:29:34.757Z","actions":[{"action":"load_dashboard","duration":1639}],"error":"page.waitForTimeout is not a function"}
+{"scenario":"simple","framework":"angular","timestamp":"2026-01-15T08:00:28.878Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:4200"}
+{"scenario":"simple","framework":"angular","timestamp":"2026-01-18T09:12:55.890Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:4200"}
+{"scenario":"simple","framework":"angular","timestamp":"2026-01-18T18:03:58.456Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:4200"}
+{"scenario":"simple","framework":"angular","timestamp":"2026-01-18T19:48:21.660Z","actions":[{"action":"load_dashboard","duration":1279},{"action":"add_100_items","duration":1579},{"action":"filter_items","duration":1903},{"action":"navigate_to_about","duration":905},{"action":"navigate_to_contact","duration":775},{"action":"navigate_to_home","duration":997},{"action":"total","duration":24667}],"totalDuration":24667}

@@ -1,0 +1,7 @@
+{"scenario":"complex","framework":"react","timestamp":"2026-01-09T10:31:41.494Z","actions":[{"action":"load_dashboard","duration":2929}],"error":"page.waitForTimeout is not a function"}
+{"scenario":"complex","framework":"react","timestamp":"2026-01-11T09:55:48.049Z","actions":[{"action":"load_dashboard","duration":2267}],"error":"page.waitForTimeout is not a function"}
+{"scenario":"complex","framework":"react","timestamp":"2026-01-11T10:15:06.302Z","actions":[{"action":"load_dashboard","duration":2239}],"error":"page.waitForTimeout is not a function"}
+{"scenario":"complex","framework":"react","timestamp":"2026-01-15T07:47:02.080Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"complex","framework":"react","timestamp":"2026-01-18T08:59:38.657Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"complex","framework":"react","timestamp":"2026-01-18T17:46:28.319Z","actions":[],"error":"net::ERR_CONNECTION_REFUSED at http://localhost:3000"}
+{"scenario":"complex","framework":"react","timestamp":"2026-01-18T19:44:10.967Z","actions":[{"action":"load_dashboard","duration":1570},{"action":"add_5000_items","duration":44108,"iterations":50},{"action":"filter_items","duration":2451},{"action":"sort_items","duration":2345},{"action":"refresh_widgets_multiple","duration":10715,"iterations":3},{"action":"navigation_sequence","duration":17382,"transitions":5},{"action":"total","duration":93268}],"totalDuration":93268}
